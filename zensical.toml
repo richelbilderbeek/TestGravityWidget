@@ -2,7 +2,7 @@
 site_name = "TestGravityWidget"
 site_url = "https://richelbilderbeek.github.io/TestGravityWidget/"
 repo_url = "https://github.com/richelbilderbeek/TestGravityWidget"
-edit_uri = "blob/master/docs/"
+edit_uri = "blob/main/docs/"
 
 nav = [
   { "Start" = "README.md"},
