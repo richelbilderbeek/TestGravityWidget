@@ -8,5 +8,4 @@ TestGravityWidget is one of [Richèl Bilderbeek's testing tools](https://richelb
 
 ## Links
 
-- [Source code](https://github.com/richelbilderbeek/TestGravityWidget)
 - [Richèl Bilderbeek's tools](https://richelbilderbeek.github.io/tools/)
